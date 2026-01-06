@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Coach | FitLife AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav>
+        <div class="logo">FitLife <span style="color:var(--primary-color)">AI</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="workouts.html">Workouts</a></li>
+            <li><a href="nutrition.html">Nutrition</a></li>
+            <li><a href="trackers.html">Trackers</a></li>
+            <li><a href="ai-helper.html" style="color:var(--primary-color)">AI Coach</a></li>
+        </ul>
+        <div>
+            <a href="login.html" class="btn btn-outline" style="margin-right: 10px;">Login</a>
+            <a href="register.html" class="btn btn-primary">Join Now</a>
+        </div>
+    </nav>
+
+    <div class="section">
+        <h1 class="section-title">Your Personal <span style="color:var(--primary-color)">AI Coach</span></h1>
+
+        <div class="chatbot-container">
+            <div class="chat-messages">
+                <div class="message bot-msg">
+                    <p style="margin-bottom: 5px;"><strong>FitBot 🤖</strong></p>
+                    <p>Hello! I'm your AI fitness assistant. Based on your recent logs, you're doing great! Would you
+                        like a suggestion for your next workout?</p>
+                </div>
+                <div class="message user-msg">
+                    <p>Yes, I want to focus on abs today.</p>
+                </div>
+                <div class="message bot-msg">
+                    <p style="margin-bottom: 5px;"><strong>FitBot 🤖</strong></p>
+                    <p>Got it! Here's a 15-minute core blast for you: <br>
+                        1. Plank (3 sets, 45s)<br>
+                        2. Russian Twists (3 sets, 20 reps)<br>
+                        3. Leg Raises (3 sets, 15 reps)<br>
+                        Let's crush it! 💪</p>
+                </div>
+            </div>
+
+            <div class="chat-input container">
+                <input type="text" placeholder="Ask me anything about your fitness..."
+                    style="flex: 1; padding: 15px; border-radius: 50px; border: none; background: #0f172a; color: #fff;">
+                <button class="btn btn-primary"
+                    style="border-radius: 50%; width: 50px; height: 50px; display: flex; align-items: center; justify-content: center;">➤</button>
+            </div>
+        </div>
+
+        <div style="margin-top: 50px; max-width: 800px; margin-left: auto; margin-right: auto;">
+            <div class="card" style="text-align: left; background: linear-gradient(to right, #1e293b, #0f172a);">
+                <h3>🔮 AI Prediction</h3>
+                <p style="margin-top: 10px; font-size: 1.1em;">Based on your current trajectory, you are on track to hit
+                    your weight goal by <strong>August 15th</strong>.</p>
+                <div style="margin-top: 20px; color: var(--primary-color);">Keep up the consistency! Increase protein
+                    intake by 10% to accelerate muscle recovery.</div>
+            </div>
+        </div>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

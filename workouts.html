@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workouts | FitLife AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .workout-badge {
+            display: inline-block;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .badge-intensity {
+            background: rgba(255, 145, 0, 0.2);
+            color: var(--secondary-color);
+        }
+
+        .badge-time {
+            background: rgba(0, 255, 136, 0.2);
+            color: var(--primary-color);
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">FitLife <span style="color:var(--primary-color)">AI</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="workouts.html" style="color:var(--primary-color)">Workouts</a></li>
+            <li><a href="nutrition.html">Nutrition</a></li>
+            <li><a href="trackers.html">Trackers</a></li>
+            <li><a href="ai-helper.html">AI Coach</a></li>
+        </ul>
+        <div>
+            <a href="login.html" class="btn btn-outline" style="margin-right: 10px;">Login</a>
+            <a href="register.html" class="btn btn-primary">Join Now</a>
+        </div>
+    </nav>
+
+    <div class="section">
+        <h1 class="section-title">Explore <span style="color:var(--primary-color)">Workouts</span></h1>
+
+        <h2 style="margin-bottom: 20px; color: var(--text-gray);">Browse by Category</h2>
+        <div class="grid" style="margin-bottom: 50px;">
+            <!-- Category 1 -->
+            <div class="card"
+                style="position: relative; overflow: hidden; height: 250px; display: flex; align-items: flex-end; background-image: linear-gradient(to top, rgba(15, 23, 42, 0.9), transparent), url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1470&auto=format&fit=crop'); background-size: cover;">
+                <div>
+                    <h3>Strength Training</h3>
+                    <p>Build muscle and power with weights.</p>
+                </div>
+            </div>
+            <!-- Category 2 -->
+            <div class="card"
+                style="position: relative; overflow: hidden; height: 250px; display: flex; align-items: flex-end; background-image: linear-gradient(to top, rgba(15, 23, 42, 0.9), transparent), url('https://images.unsplash.com/photo-1538805060512-e21960691969?q=80&w=1470&auto=format&fit=crop'); background-size: cover;">
+                <div>
+                    <h3>Cardio & HIIT</h3>
+                    <p>Burn calories and boost endurance.</p>
+                </div>
+            </div>
+            <!-- Category 3 -->
+            <div class="card"
+                style="position: relative; overflow: hidden; height: 250px; display: flex; align-items: flex-end; background-image: linear-gradient(to top, rgba(15, 23, 42, 0.9), transparent), url('https://images.unsplash.com/photo-1544367563-12123d8959bd?q=80&w=1470&auto=format&fit=crop'); background-size: cover;">
+                <div>
+                    <h3>Yoga & Mobility</h3>
+                    <p>Improve flexibility and balance.</p>
+                </div>
+            </div>
+        </div>
+
+        <h2 style="margin-bottom: 20px; color: var(--text-gray);">Suggested for You</h2>
+        <div class="grid">
+            <div class="card">
+                <span class="workout-badge badge-intensity">High Intensity</span>
+                <span class="workout-badge badge-time">20 Mins</span>
+                <h3>Full Body Fat Burn</h3>
+                <p style="margin-bottom: 15px; color: var(--text-gray);">No equipment needed. Perfect for burning
+                    calories quickly.</p>
+                <button class="btn btn-outline" style="width: 100%;">Start Workout</button>
+            </div>
+            <div class="card">
+                <span class="workout-badge badge-intensity">Moderate</span>
+                <span class="workout-badge badge-time">45 Mins</span>
+                <h3>Upper Body Power</h3>
+                <p style="margin-bottom: 15px; color: var(--text-gray);">Focus on chest, shoulders, and triceps.
+                    Dumbbells required.</p>
+                <button class="btn btn-outline" style="width: 100%;">Start Workout</button>
+            </div>
+            <div class="card">
+                <span class="workout-badge badge-intensity">Low Impact</span>
+                <span class="workout-badge badge-time">30 Mins</span>
+                <h3>Morning Yoga Flow</h3>
+                <p style="margin-bottom: 15px; color: var(--text-gray);">Wake up your body and mind with this gentle
+                    sequence.</p>
+                <button class="btn btn-outline" style="width: 100%;">Start Workout</button>
+            </div>
+        </div>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

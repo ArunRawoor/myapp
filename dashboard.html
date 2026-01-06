@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | FitLife AI</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            padding: 20px 5%;
+        }
+
+        .stat-card {
+            background: var(--bg-card);
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .stat-value {
+            font-size: 2rem;
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+
+        .bmi-calculator {
+            background: var(--bg-card);
+            padding: 30px;
+            border-radius: 15px;
+            grid-column: span 1;
+            /* On larger screens, maybe span. */
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">FitLife <span style="color:var(--primary-color)">AI</span></div>
+        <div class="menu-toggle">☰</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="workouts.html">Workouts</a></li>
+            <li><a href="nutrition.html">Nutrition</a></li>
+            <li><a href="trackers.html">Trackers</a></li>
+            <li><a href="ai-helper.html">AI Coach</a></li>
+        </ul>
+        <div>
+            <!-- Auth buttons will be injected/updated by auth.js -->
+            <button onclick="logout()" class="btn btn-outline" id="logout-btn">Logout</button>
+        </div>
+    </nav>
+
+    <header class="section" style="padding-bottom: 20px;">
+        <h1 style="text-align: center;">Welcome back, <span id="user-name"
+                style="color: var(--primary-color);">Member</span>! 👋</h1>
+    </header>
+
+    <section class="dashboard-grid">
+        <!-- Profile / Stats -->
+        <div class="stat-card">
+            <h3>Current Weight</h3>
+            <p class="stat-value" id="weight-display">-- kg</p>
+            <p style="font-size: 0.9rem; color: var(--text-gray);">Goal: 70 kg</p>
+        </div>
+        <div class="stat-card">
+            <h3>Calories Today</h3>
+            <p class="stat-value">1,250</p>
+            <p style="font-size: 0.9rem; color: var(--text-gray);">Goal: 2,000</p>
+        </div>
+        <div class="stat-card">
+            <h3>Workouts This Week</h3>
+            <p class="stat-value">3</p>
+            <p style="font-size: 0.9rem; color: var(--text-gray);">Keep it up!</p>
+        </div>
+
+        <!-- BMI Calculator -->
+        <div class="bmi-calculator">
+            <h3 style="margin-bottom: 20px; color: var(--secondary-color);">BMI Calculator</h3>
+            <div class="form-group">
+                <label>Height (cm)</label>
+                <input type="number" id="bmi-height" placeholder="175">
+            </div>
+            <div class="form-group">
+                <label>Weight (kg)</label>
+                <input type="number" id="bmi-weight" placeholder="70">
+            </div>
+            <button onclick="calculateBMI()" class="btn btn-primary" style="width: 100%;">Calculate BMI</button>
+            <div id="bmi-result" style="margin-top: 15px; font-weight: bold;"></div>
+        </div>
+    </section>
+
+    <!-- Quick Links -->
+    <section class="section" style="padding-top: 0;">
+        <h2 class="section-title">Quick Actions</h2>
+        <div class="grid">
+            <div class="card" onclick="window.location.href='workouts.html'" style="cursor: pointer;">
+                <h3>🏋️ Start Workout</h3>
+                <p>Pick up where you left off.</p>
+            </div>
+            <div class="card" onclick="window.location.href='nutrition.html'" style="cursor: pointer;">
+                <h3>🥗 Log Meal</h3>
+                <p>Track your calories instantly.</p>
+            </div>
+            <div class="card" onclick="window.location.href='ai-helper.html'" style="cursor: pointer;">
+                <h3>🤖 Ask AI Coach</h3>
+                <p>Get advice on your form.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Firebase SDKs -->
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+    <script src="js/firebase-config.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+
+</html>
